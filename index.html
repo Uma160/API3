@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🍳 Поиск рецептов</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-theme="light">
+    <!-- Боковые украшения-блюда -->
+    <div class="side-decor side-left">
+      <div class="dish">🍜</div>
+      <div class="dish">🥗</div>
+      <div class="dish">🍣</div>
+    </div>
+    <div class="side-decor side-right">
+      <div class="dish">🍝</div>
+      <div class="dish">🍕</div>
+      <div class="dish">🍰</div>
+    </div>
+
+    <header class="site-header">
+      <h1>🍳 Поиск рецептов</h1>
+      <div class="theme-switcher" title="Сменить тему">
+        <button data-theme-btn="light" title="Светлая">☀️</button>
+        <button data-theme-btn="dark" title="Тёмная">🌙</button>
+        <button data-theme-btn="warm" title="Тёплая">🔥</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="search-bar">
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Введите название блюда, например: pasta"
+        />
+        <button id="searchBtn">Найти</button>
+        <button id="favoritesBtn" class="fav-toggle">⭐ Избранное</button>
+      </div>
+
+      <section>
+        <h2 id="resultsTitle">Лёгкие рецепты</h2>
+        <div id="recipesGrid" class="recipes-grid"></div>
+      </section>
+    </main>
+
+    <!-- Модальное окно с рецептом -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
